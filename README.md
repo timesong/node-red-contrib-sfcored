@@ -1,6 +1,6 @@
 # Node-RED SFCoRED Integration
 
-Node-RED integration for SFCoRED.
+Node-RED integration for [SFCoRED](https://sfcored.com).
 
 ## Features
 - ⚡ **Event Triggers**: Subscribe to SFC step events
